@@ -1,0 +1,1 @@
+Certifier Framework for Confidential Computing - Minutes of meetings held in 2024
