@@ -3,9 +3,7 @@
 **Date**: Wed, Apr, 24, 2024,                **Time**: 6-7am PST
 
 ## Attendees
-- Chris Ramming
-- Aditya Gurajada
-- John Manferdelli
+- Community: Chris Ramming, John Manferdelli, Aditya Gurajada
 - Broadcom: Ye Li, Radoslav Gerganov
 - Samsung: Bokdeuk-Jeong, Jinbum Park
 - Others: None
