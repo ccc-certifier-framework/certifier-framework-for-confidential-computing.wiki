@@ -4,7 +4,7 @@
 
 ## Attendees
 - Community: Chris Ramming, John Manferdelli, Aditya Gurajada
-- Broadcom: Ye Li, Radoslav Gerganov
+- Broadcom: Ye Li, Radoslav Gerganov, Sung Lee
 - Samsung: Bokdeuk-Jeong, Jinbum Park
 - Others: None
 
@@ -52,7 +52,7 @@
 
 ## Minutes \& Status Updates
 
-1. Round-table: All members presented their objective and what they wish to get out of this recurring meeting.
+1. **Round-table:** All members presented their objective and what they wish to get out of this recurring meeting.
    Overall, there was general consensus that we should continue this collaborative communication to
    keep interest and progress alive on the certifier Framework project.
 
@@ -60,19 +60,21 @@
 
    - (Chris) Interested to fix privacy / security problems in CC. CFCC is the glue to
      enable this. Sees this project immensely important to works that CCC is doing.
-     Govt would like to see all CCC eforts successful and CFCC enables that.
-     We need community involvement and raise attention. Get companies, other govt agencies
-     and ujniv students / faculties to get more inolved.
+
+     - Govt would like to see all CCC efforts successful and CFCC enables that.
+     - We need community involvement and raise attention. Get companies, other govt agencies
+     and univ students / faculties to get more inolved.
 
      - Make this meeting locus of energy to spearhead CCC and CFCC.
 
-1. (Samsung) - Keep the interaction w/ CFCC and  keep the project going forward.
+1. (Samsung) - Keep the interaction w/ CFCC and keep the project going forward.
    Interested to discuss what new interfaces we need to add and extend support for Islet platform.
 
     - (Chris): We need to leverage Samsung's expertise on edge deployments of CC.
 
-    - (Bokdeuk): H/w not out there, yet. Still working on simulator. Another collaboration w/Univ
-       Korea Advanced Institute of Science & Technology [KAIST](https://www.kaist.ac.kr/en/), Daejeon. 
+    - (Bokdeuk): H/w not out there, yet. Still working on simulator. 
+    - Another collaboration w/Univ Korea Advanced Institute of Science & Technology [KAIST](https://www.kaist.ac.kr/en/), Daejeon. 
+
        They are using Unikernel called [OSV](http://osv.io/): OSv is the [open-source](https://osv.io/frequently-asked-questions) 
        [versatile](https://www.mikelangelo-project.eu/technology/universal-unikernel-osv/) modular unikernel designed to run 
        [unmodified Linux applications](https://github.com/cloudius-systems/osv/wiki/OSv-Linux-ABI-Compatibility)
@@ -118,4 +120,5 @@
     May 15 @ 8:00 am - 9:00 am
 
 1. Chris: Attending CCC and Govt affairs meeting. Create white paper reg cryptographic techniques
-   and relationship to CCC. Create joint WP between CCC and Multi-Party Computing alliance.
+   and relationship to CCC. Create joint WP between CCC and the [Multi-Party Computing[(https://www.mpcalliance.org/) alliance.
+   MPC alliance is focussed on "Powering secure computation, together".
