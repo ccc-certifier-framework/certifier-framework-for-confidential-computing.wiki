@@ -15,7 +15,6 @@
 2. Discuss: Chris: How-to best project CFCC forward externally. CF is a diff kind of SDK (as opposed to Gramine or OE.) 
    Lily Sturman (Red Hat) - working up on some CCC project layer-cake collateral. We need to better represent ourselves in that doc. 
 3. Discuss: Chris: CCC "Gaps" doc being developed. Need some details on tamper-proof and tamper-evidence on hw/TEE designs.
-4. Rado: put up your update ...
 
 ### Status Updates
 
@@ -27,6 +26,7 @@
 6. Mentored / Provided KT-hand-holding to U of Missouri team (Hemanth) to understand Certifier Framework build system.
 7. John gave talk to National Academy of Sciences on CC
 8. John invited ... some folks from Euro to join CFCC, to continue discussions. (follow-up w/John).
+9. Rado: working on the integration of [Ray](https://www.ray.io/) deployments with the Certifier Framework
 
 ### Action Items
 
