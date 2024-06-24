@@ -11,7 +11,7 @@
 
 ## Agenda
 
-1. 
+1. Discuss mentoring project ideas; E.g. port of CFCC to Mac/OSX
 
 ### Status Updates
 
