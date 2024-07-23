@@ -12,7 +12,8 @@
 ## Agenda
 
 1. [Issue #250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250) Discuss mentorship opportunity for CCC project ideas; E.g. 
-- (Ye) Figuring out how Coconut-SVSM works with SEV-SNP and attempt to add support of it as another backend to the Certifier Framework; port of CFCC to Mac/OSX
+- (Ye) Figuring out how Coconut-SVSM works with SEV-SNP and attempt to add support of it as another backend to the Certifier Framework; 
+- Port of CFCC to Mac/OSX
 2. (John) Update on your talk on Quantum resistant algs and integration with CFCC library to CCC -- did that happen?
 3. (John/Chris) Update on request from MU Prof. Calyam for guidance with NSF proposal
 3. (John) Other updates from external interactions
