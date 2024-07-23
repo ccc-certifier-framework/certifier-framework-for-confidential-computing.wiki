@@ -11,7 +11,18 @@
 
 ## Agenda
 
-1. [Issue #250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250)Discuss mentorship opportunity for CCC project ideas; E.g. port of CFCC to Mac/OSX
+1. [Issue #250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250) Discuss mentorship opportunity for CCC project ideas; E.g. port of CFCC to Mac/OSX
+2. (John/Chris) Update on request from MU Prof. Calyam for guidance with NSF proposal
+3. (John) Other updates from external interactions
+
+## Pending items from past backlog list
+
+- [PR #246](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/pull/246) is assigned to Ye & John. Please resolve whatever needs to be done to get this in.
+- Ye - investigate and come-up with a recommendation for a static analysis tool to be implemented in our repo
+- Rado -- investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
+- Aditya -- once the tools / processes are identified, will coordinate with Ye & Rado to implement the dev/Ci-processes required.
+- Aditya -- follow-up on code-level cleanup items for Ubuntu-Linux, sev-simulator changes
+- Aditya will take John's recent writeup on Quantum safe crypto algorithms and update Wiki. Work w/ John to finalize.
 
 ### Status Updates
 
