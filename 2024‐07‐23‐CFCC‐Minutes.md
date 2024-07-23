@@ -1,6 +1,6 @@
 ## Certifier Framework Monthly Meeting
 
-**Date**: Wed, June, 26, 2024,                **Time**: 6-7 am PST
+**Date**: Wed, July, 24, 2024,                **Time**: 6-7 am PST
 
 ## Attendees
 - Community: John Manferdelli, Chris Ramming, Aditya Gurajada
