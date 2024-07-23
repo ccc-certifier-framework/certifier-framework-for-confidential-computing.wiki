@@ -2,6 +2,8 @@
 
 **Date**: Wed, July, 24, 2024,                **Time**: 6-7 am PST
 
+NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
+
 ## Attendees
 - Community: John Manferdelli, Chris Ramming, Aditya Gurajada
 - Broadcom: Ye Li, Rado Gerganov
