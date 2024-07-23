@@ -11,7 +11,7 @@
 
 ## Agenda
 
-1. Discuss mentoring project ideas; E.g. port of CFCC to Mac/OSX
+1. [Issue #250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250)Discuss mentorship opportunity for CCC project ideas; E.g. port of CFCC to Mac/OSX
 
 ### Status Updates
 
