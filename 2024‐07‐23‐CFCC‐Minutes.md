@@ -8,7 +8,6 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 - Community: John Manferdelli, Chris Ramming, Aditya Gurajada
 - Broadcom: Ye Li, Rado Gerganov
 - Samsung: Bokdeuk Jeong
-- AMD: Harold Gilkey (AMD)
 - Others: None
 
 ## Agenda
@@ -40,3 +39,6 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 
 1. (Ye) Need to find out design issues from AMD
 2. John: Will own appln development: Use CFCC to build a private communication appln. Requires h/w. Some dependencies for intern person to drive. Can run with simulated-SEV. Aditya to follow-up w/John.
+3. Ye: Did static analysis "basic"-check w/CppCheck: Found some error on Keystone - had double definition of report struct. Log an issue for this error.
+4. CppCheck - available on all platforms.
+5. Aditya to investigate how to integrate this into CI.
