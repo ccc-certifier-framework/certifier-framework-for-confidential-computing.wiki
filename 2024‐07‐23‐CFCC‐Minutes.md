@@ -34,6 +34,8 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 2. Group from MS & someone in Germany interested in CFCC: Some networking going on with both teams.
 3. John thinking about implementing in CFCC support for Quantum safe algos, which is mostly OpenSSL. S/W testing is possible.
 4. John reports that MS was interested in porting CFCC to run on Mac/OSX.
+5. Chris: Updated on NSF project solicitation for CC projects, around privacy solutions. CC is necessary foundation for privacy solutions; working on WP w/Intel. WH came out with Pres order on Privacy. NSF came out with RFCs for projects around CC.
+- See [NSF's proposal](https://new.nsf.gov/funding/opportunities/privacy-preserving-data-sharing-practice-pdasp/nsf24-585/solicitation)
 
 ### Action Items
 
