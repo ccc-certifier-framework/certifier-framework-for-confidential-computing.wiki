@@ -36,6 +36,7 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 4. John reports that MS was interested in porting CFCC to run on Mac/OSX.
 5. Chris: Updated on NSF project solicitation for CC projects, around privacy solutions. CC is necessary foundation for privacy solutions; working on WP w/Intel. WH came out with Pres order on Privacy. NSF came out with RFCs for projects around CC.
 - See [NSF's proposal](https://new.nsf.gov/funding/opportunities/privacy-preserving-data-sharing-practice-pdasp/nsf24-585/solicitation)
+6. Bokdeuk (Samsung) and Ye had a discussion about support needed in CFCC for application update, specifically about sealing, in addition to re-certification.
 
 ### Action Items
 
@@ -45,3 +46,4 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 4. CppCheck - available on all platforms.
 5. Aditya to investigate how to integrate this into CI.
 6. Rado - To follow-up on OSS dynamic analysis tools (e.g. ~ Coverity). Check w/Sal.
+7. Ye to double-check interface for what's exposed for dev usage & applications. Will revert to Samsung.
