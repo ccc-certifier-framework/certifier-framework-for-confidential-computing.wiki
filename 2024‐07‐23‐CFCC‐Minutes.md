@@ -42,3 +42,4 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 3. Ye: Did static analysis "basic"-check w/CppCheck: Found some error on Keystone - had double definition of report struct. Log an issue for this error.
 4. CppCheck - available on all platforms.
 5. Aditya to investigate how to integrate this into CI.
+6. Rado - To follow-up on OSS dynamic analysis tools (e.g. ~ Coverity). Check w/Sal.
