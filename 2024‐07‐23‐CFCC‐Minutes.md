@@ -31,7 +31,7 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 
 ### Status Updates
 
-1. 
+1. John gave a talk to CCC TAC in June 2024, on Quantum safe crypto algorithms. Working on a blog on this topic. Will share link to talk.
 
 ### Action Items
 
