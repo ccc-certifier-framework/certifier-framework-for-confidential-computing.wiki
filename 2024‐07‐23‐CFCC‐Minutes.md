@@ -34,6 +34,7 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 1. John gave a talk to CCC TAC in June 2024, on Quantum safe crypto algorithms. Working on a blog on this topic. Will share link to talk. Upshot: Algos need to be supported in h/w. Algos ~20-30% slower than current algorithms; due to use of SHA-3.
 2. Group from MS & someone in Germany interested in CFCC: Some networking going on with both teams.
 3. John thinking about implementing in CFCC support for Quantum safe algos, which is mostly OpenSSL. S/W testing is possible.
+4. John reports that MS was interested in porting CFCC to run on Mac/OSX.
 
 ### Action Items
 
