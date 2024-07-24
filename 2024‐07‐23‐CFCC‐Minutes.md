@@ -38,4 +38,5 @@ NOTE: The Wiki-file's date in the name is wrong; will fix it after the meeting.
 
 ### Action Items
 
-1. 
+1. (Ye) Need to find out design issues from AMD
+2. John: Will own appln development: Use CFCC to build a private communication appln. Requires h/w. Some dependencies for intern person to drive. Can run with simulated-SEV. Aditya to follow-up w/John.
