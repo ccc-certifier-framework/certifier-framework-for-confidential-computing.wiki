@@ -14,7 +14,7 @@
 
 ## Pending items from past backlog list
 
-- [PR #246](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/pull/246) is assigned to Ye & John. Please resolve whatever needs to be done to get this in.
+- [PR #246](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/pull/246) is assigned to Ye & John. __Resolved and committed__ on 7/24/2024. Please resolve whatever needs to be done to get this in.
 - Ye - investigate and come-up with a recommendation for a static analysis tool to be implemented in our repo
 - Rado -- investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
 - Aditya -- once the tools / processes are identified, will coordinate with Ye & Rado to implement the dev/Ci-processes required.
