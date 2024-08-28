@@ -24,7 +24,7 @@
 ### Status Updates
 
 - Chris & John met with Prof. Calyam. Gave feedback on their proposal to NSF. Ashish is revising based on feedback, and to coordinate w/CFCC core members if needed.
-- Ye investigatded staxtic analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks.
+- Ye investigated staxtic analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
 
 ### Action Items
 
