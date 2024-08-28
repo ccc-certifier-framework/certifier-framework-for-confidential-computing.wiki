@@ -6,7 +6,7 @@
 - Community: ~John Manferdelli~ (in closed door meetings back East), Chris Ramming, Aditya Gurajada
 - Broadcom: Ye Li, Rado Gerganov
 - Samsung: Bokdeuk Jeong
-- Others: None
+- Others: Ashish Pandey (Univ of Missouri)
 
 ## Agenda
 
