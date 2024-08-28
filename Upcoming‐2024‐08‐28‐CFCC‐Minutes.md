@@ -27,9 +27,11 @@
 - Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
 - Chris: CCC board meeting today. Will some collaboration with CCC and MPC (Multi-Party computation) alliance. Chris to push evangelize this, and get some discussion.
 - Ashish: Going thru CFCC framework & code, and blogs. Started to do setup on personal machine. Will reach out if there are install / setup issues.
+- Plan is to modify CFCC to execute scientific workflows in Cloud env, with secure enclaves. Secure pipelines of workflows in cloud envs.
 
 ### Action Items
 
 - Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further.
-- 
+- Ashish: 
+    - Review [Simple App Readme](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/blob/main/sample_apps/simple_app/instructions.md)
 
