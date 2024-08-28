@@ -3,7 +3,7 @@
 **Date**: Wed, Aug, 28, 2024,                **Time**: 6-7 am PST
 
 ## Attendees
-- Community: John Manferdelli, Chris Ramming, Aditya Gurajada
+- Community: ~John Manferdelli~ (in closed door meetings back East), Chris Ramming, Aditya Gurajada
 - Broadcom: Ye Li, Rado Gerganov
 - Samsung: Bokdeuk Jeong
 - Others: None
