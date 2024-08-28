@@ -23,5 +23,7 @@
 
 ### Status Updates
 
+- Chris & John met with Prof. Calyam. Gave feedback on their proposal to NSF. Ashish is revising based on feedback, and to coordinate w/CFCC core members if needed.
+
 ### Action Items
 
