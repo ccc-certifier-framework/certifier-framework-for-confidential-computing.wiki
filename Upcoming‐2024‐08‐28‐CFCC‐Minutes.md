@@ -35,4 +35,5 @@
 - Ashish: Review:
     - [Simple App Readme](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/blob/main/sample_apps/simple_app/instructions.md)
     - [Nuts-and-bolts of a real-life appln](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/blob/main/Doc/developer_tour.md)
+    - Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
 
