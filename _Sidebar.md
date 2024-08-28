@@ -4,7 +4,7 @@
 
 [CFCC-2024-Meeting-Minutes](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/2024%E2%80%90CFCC%E2%80%90Meeting%E2%80%90Minutes)
 
-- [Upcoming-2024‐08‐28-CFCC-Minutes](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/Upcoming%E2%80%902024%E2%80%9008%E2%80%9028%E2%80%90CFCC%E2%80%90Minutes)
+- [2024‐08‐28-CFCC-Minutes](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/Upcoming%E2%80%902024%E2%80%9008%E2%80%9028%E2%80%90CFCC%E2%80%90Minutes)
 
 - [2024‐07‐23-CFCC-Minutes](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/2024%E2%80%9007%E2%80%9023%E2%80%90CFCC%E2%80%90Minutes)
 
