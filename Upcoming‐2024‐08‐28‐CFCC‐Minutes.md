@@ -32,6 +32,7 @@
 ### Action Items
 
 - Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further.
-- Ashish: 
-    - Review [Simple App Readme](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/blob/main/sample_apps/simple_app/instructions.md)
+- Ashish: Review:
+    - [Simple App Readme](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/blob/main/sample_apps/simple_app/instructions.md)
+    - [Nuts-and-bolts of a real-life appln](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/blob/main/Doc/developer_tour.md)
 
