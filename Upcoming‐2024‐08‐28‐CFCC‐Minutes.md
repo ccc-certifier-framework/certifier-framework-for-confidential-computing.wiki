@@ -4,8 +4,8 @@
 
 ## Attendees
 - Community: ~John Manferdelli~ (in closed door meetings back East), Chris Ramming, Aditya Gurajada
-- Broadcom: Ye Li, Rado Gerganov
-- Samsung: Bokdeuk Jeong
+- Broadcom: Ye Li ~Rado Gerganov~
+- Samsung: ~Bokdeuk Jeong~
 - Others: Ashish Pandey (Univ of Missouri)
 
 ## Agenda
@@ -31,9 +31,10 @@
 
 ### Action Items
 
-- Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further.
+- Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further. Started email thread with John ...
 - Ashish: Review:
     - [Simple App Readme](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/blob/main/sample_apps/simple_app/instructions.md)
     - [Nuts-and-bolts of a real-life appln](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/blob/main/Doc/developer_tour.md)
     - Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
+- (Aditya) Pushed off email to UCB Keystone owners asking for engineer to work with Ye on issue #251
 
