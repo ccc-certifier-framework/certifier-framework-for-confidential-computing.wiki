@@ -25,9 +25,9 @@
 
 - Chris & John met with Prof. Calyam. Gave feedback on their proposal to NSF. Ashish is revising based on feedback, and to coordinate w/CFCC core members if needed.
 - Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
-- Chris: CCC board meeting today. Will some collaboration with CCC and MPC (Multi-Party computation) alliance. Chris to push evangelize this, and get some discussion.
+- Chris: CCC board meeting today. Will need some collaboration with CCC and MPC (Multi-Party computation) alliance. Chris to evangelize this in board meeting, and get some discussion going on this topic.
 - Ashish: Going thru CFCC framework & code, and blogs. Started to do setup on personal machine. Will reach out if there are install / setup issues.
-- Plan is to modify CFCC to execute scientific workflows in Cloud env, with secure enclaves. Secure pipelines of workflows in cloud envs.
+     - Plan is to modify CFCC to execute scientific workflows in Cloud env, with secure enclaves. Secure pipelines of workflows in cloud envs.
 
 ### Action Items
 
