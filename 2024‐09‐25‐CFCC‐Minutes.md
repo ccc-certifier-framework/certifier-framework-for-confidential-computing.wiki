@@ -1,0 +1,34 @@
+## Certifier Framework Monthly Meeting
+
+**Date**: Wed, Sep, 25, 2024,                **Time**: 6-7 am PST
+
+## Attendees
+- Community: Aditya Gurajada, John Manferdelli
+- Broadcom: Ye Li Rado Gerganov
+- Samsung: Bokdeuk Jeong
+- Others: Ashish Pandey (Univ of Missouri)
+
+## Agenda
+
+- Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further. Started email thread with John
+## Pending items from past backlog list
+
+- Ye - investigate and come-up with a recommendation for a static analysis tool to be implemented in our repo
+- Rado -- investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
+- Aditya -- once the tools / processes are identified, will coordinate with Ye & Rado to implement the dev/Ci-processes required.
+- Aditya -- follow-up on code-level cleanup items for Ubuntu-Linux, sev-simulator changes
+- Aditya will take John's recent writeup on Quantum safe crypto algorithms and update Wiki. Work w/ John to finalize.
+
+### Status Updates
+
+- Aditya & Ashish had a brainstorming session on getting MU team started on CFCC.
+- Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
+- Ashish: Going thru CFCC framework & code, and blogs. Started to do setup on personal machine. Will reach out if there are install / setup issues.
+     - Plan is to modify CFCC to execute scientific workflows in Cloud env, with secure enclaves. Secure pipelines of workflows in cloud envs.
+
+### Action Items
+
+- Ashish: Review CFCC:
+    - Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
+- (Aditya) Pushed off email to UCB Keystone owners asking for engineer to work with Ye on issue #251
+
