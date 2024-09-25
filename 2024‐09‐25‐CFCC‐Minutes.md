@@ -3,7 +3,7 @@
 **Date**: Wed, Sep, 25, 2024,                **Time**: 6-7 am PST
 
 ## Attendees
-- Community: Aditya Gurajada, John Manferdelli
+- Community: Aditya Gurajada, John Manferdelli, Chris Ramming
 - Broadcom: Ye Li, Rado Gerganov
 - Samsung: ~Bokdeuk Jeong~
 - Others: ~Ashish Pandey,~ Pari Patel (Univ of Missouri)
@@ -13,6 +13,8 @@
 ## Agenda
 
 - Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further. Started email thread with John
+
+- Team: We went thru a quick scan of open issues and did a bit of updates / scrubbing.
 
 ## Pending items from past backlog list
 
@@ -51,5 +53,4 @@
 
 ### Action Items
 
-- Ashish: Review CFCC:
-    - Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
+- Ashish: Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
