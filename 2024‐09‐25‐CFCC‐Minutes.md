@@ -23,6 +23,7 @@
 
 - Aditya & Ashish had a brainstorming session on getting MU team started on CFCC.
 - Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
+  - 9/25/2024: Alex from UCB is trying to reach Dayeol Lee.
 - Ashish: Going thru CFCC framework & code, and blogs. Started to do setup on personal machine. Will reach out if there are install / setup issues.
      - Plan is to modify CFCC to execute scientific workflows in Cloud env, with secure enclaves. Secure pipelines of workflows in cloud envs.
 
