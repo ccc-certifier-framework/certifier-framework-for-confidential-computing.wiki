@@ -6,7 +6,7 @@
 - Community: Aditya Gurajada, John Manferdelli
 - Broadcom: Ye Li, Rado Gerganov
 - Samsung: Bokdeuk Jeong
-- Others: Ashish Pandey, Pari Patel (Univ of Missouri)
+- Others: ~Ashish Pandey,~ Pari Patel (Univ of Missouri)
 - Data Village: Arne Goeteyn, 
 - Jacob Lagerros (London, Open-Source Silicon computing, startup founder)
 
@@ -23,11 +23,14 @@
 
 ### Status Updates
 
+- (Chris) CCC-Board meeting: Activities to define new marketing strategy / public awarenes for CC.
+  - Exploring couple of new use-cases; ML, s/w supply chain integrity [etc.]
+
 - 9/11/2024: Aditya & Ashish had a brainstorming session on getting MU team started on CFCC.
 - Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
   - (Aditya) Pushed off email to UCB Keystone owners asking for engineer to work with Ye on issue #251
   - 9/25/2024: Alex from UCB is trying to reach Dayeol Lee.
-- Ashish: Going thru CFCC framework & code, and blogs. Started to do setup on personal machine. Will reach out if there are install / setup issues.
+- Ashish/Pari: Going thru CFCC framework & code, and blogs. Started to do setup on personal machine. Will reach out if there are install / setup issues.
      - Plan is to modify CFCC to execute scientific workflows in Cloud env, with secure enclaves. Secure pipelines of workflows in cloud envs.
 
 ### Action Items
