@@ -4,9 +4,11 @@
 
 ## Attendees
 - Community: Aditya Gurajada, John Manferdelli
-- Broadcom: Ye Li Rado Gerganov
+- Broadcom: Ye Li, Rado Gerganov
 - Samsung: Bokdeuk Jeong
-- Others: Ashish Pandey (Univ of Missouri)
+- Others: Ashish Pandey, Pari Patel (Univ of Missouri)
+- Data Village: Arne Goeteyn, 
+- Jacob Lagerros (London, Open-Source Silicon computing, startup founder)
 
 ## Agenda
 
@@ -32,4 +34,3 @@
 
 - Ashish: Review CFCC:
     - Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
-- 
