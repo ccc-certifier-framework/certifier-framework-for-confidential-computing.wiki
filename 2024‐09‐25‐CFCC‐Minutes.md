@@ -26,8 +26,14 @@
 - (Chris) CCC-Board meeting: Activities to define new marketing strategy / public awarenes for CC.
   - Exploring couple of new use-cases; ML, s/w supply chain integrity [etc.]
 
+- (John) 3+John (MS, Cornell, and another person) started company to work with German Acad of Sciences, to study use-cases of CC.
+  - Extend use-cases to small devices for cars, factory floor -- Some work may come into CFCC
+  - Supporting small p/fs (e.g., Samsung's client for ARM). Library for policy-control on APIs.
+
 - 9/11/2024: Aditya & Ashish had a brainstorming session on getting MU team started on CFCC.
+
 - Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
+
   - (Aditya) Pushed off email to UCB Keystone owners asking for engineer to work with Ye on issue #251
   - 9/25/2024: Alex from UCB is trying to reach Dayeol Lee.
 - Ashish/Pari: Going thru CFCC framework & code, and blogs. Started to do setup on personal machine. Will reach out if there are install / setup issues.
