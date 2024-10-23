@@ -10,11 +10,22 @@
 - Data Village: ~Arne Goeteyn~, 
 - ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
 
+Short meeting; low attendance. Went thru quick updates of pending backlog and closed early.
+
 ## Agenda
 
 - Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further. Started email thread with John
 
 - Team: Quick scan of open issues and did a bit of updates / scrubbing.
+
+### Status Updates
+
+- (Bok-deuk): Samsung team is busy working on their own Islet project
+   - Finished implementing APIs for providing sealing key. Currently no h/w support.
+   - Implemented in s/w using firmware-provided keys running in TEE.
+   - Qs. [?] Keys retrieved from external sources; should have any requirements to retrieve keys from local device.
+
+- (John) Gave a talk on CC in Germany. Flew-in late, so could not attend today.
 
 ## Pending items from past backlog list
 
@@ -26,15 +37,6 @@
 - Aditya -- follow-up on code-level cleanup items for Ubuntu-Linux, sev-simulator changes
 
 - Aditya will take John's recent writeup on Quantum safe crypto algorithms and update Wiki. Work w/ John to finalize.
-
-### Status Updates
-
-- (Bok-deuk): Samsung team is busy working on their own Islet project
-   - Finished implementing APIs for providing sealing key. Currently no h/w support.
-   - Implemented in s/w using firmware-provided keys running in TEE.
-   - Qs. [?] Keys retrieved from external sources; should have any requirements to retrieve keys from local device.
-
-- (John) Gave a talk on CC in Germany. Could not attend.
 
 - Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
   - (9/25/2024): Ye said he will try to charge-ahead w/local builds to overcome Keystone build issues. 
