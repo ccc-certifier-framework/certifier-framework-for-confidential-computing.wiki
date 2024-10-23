@@ -52,7 +52,8 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
 
 - (Bokdeuk) Open up a discussion item asking for more info on necessity of using keys provided by local device.
 
-- (Bokdeuk) Follow-up on #247 to get responses from @jlmucb
+
+- (Bokdeuk) Follow-up on #247 to get responses from @jlmucb
 
 - Ashish: Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
 
