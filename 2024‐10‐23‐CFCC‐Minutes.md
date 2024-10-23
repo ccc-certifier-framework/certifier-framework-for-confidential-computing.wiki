@@ -4,9 +4,9 @@
 
 ## Attendees
 - Community: Aditya Gurajada, ~John Manferdelli~, Chris Ramming
-- Broadcom: Ye Li, Rado Gerganov
+- Broadcom: ~Ye Li~, ~Rado Gerganov~
 - Samsung: Bokdeuk Jeong
-- Others: ~Ashish Pandey,~ Pari Patel (Univ of Missouri)
+- Others: ~Ashish Pandey~, Pari Patel (Univ of Missouri)
 - Data Village: Arne Goeteyn, 
 - Jacob Lagerros (London, Open-Source Silicon computing, startup founder)
 
@@ -29,9 +29,12 @@
 
 ### Status Updates
 
-- (John) 3+John (MS, Cornell, and another person) started company to work with German Acad of Sciences, to study use-cases of CC.
-  - Extend use-cases to small devices for cars, factory floor -- Some work may come into CFCC
-  - Supporting small p/fs (e.g., Samsung's client for ARM). Library for policy-control on APIs.
+- (Bok-deuk): Samsung team is busy working on their own Islet project
+   - Finished implementing APIs for providing sealing key. Currently no h/w support.
+   - Implemented in s/w using firmware-provided keys running in TEE.
+   - Qs. [?] Keys retrieved from external sources; should have any requirements to retrieve keys from local device.
+
+- (John) Gave a talk on CC in Germany. Could not attend.
 
 - Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
   - (9/25/2024): Ye said he will try to charge-ahead w/local builds to overcome Keystone build issues. 
@@ -44,6 +47,8 @@
 
 
 ### Action Items
+
+- (Bokdeuk) Open up a discussion item asking for more info on necessity of using keys provided by local device.
 
 - Ashish: Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
 
