@@ -6,9 +6,9 @@
 - Community: Aditya Gurajada, ~John Manferdelli~, Chris Ramming
 - Broadcom: ~Ye Li~, ~Rado Gerganov~
 - Samsung: Bokdeuk Jeong
-- Others: ~Ashish Pandey~, Pari Patel (Univ of Missouri)
-- Data Village: Arne Goeteyn, 
-- Jacob Lagerros (London, Open-Source Silicon computing, startup founder)
+- Others: ~Ashish Pandey~, ~Pari Patel~ (Univ of Missouri)
+- Data Village: ~Arne Goeteyn~, 
+- ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
 
 ## Agenda
 
