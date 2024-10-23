@@ -46,3 +46,5 @@
 ### Action Items
 
 - Ashish: Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
+
+- Rado: Retrieve from backups and restore meeting minutes from Aug 28th, 2024; Accidentally deleted by Aditya.
