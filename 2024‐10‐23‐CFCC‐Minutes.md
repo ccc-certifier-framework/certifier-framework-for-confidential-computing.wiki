@@ -16,7 +16,7 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
 
 - Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further. Started email thread with John
 
-- Team: Quick scan of open issues and did a bit of updates / scrubbing.
+- Team: Noted couple of new issues and did a bit of updates / scrubbing.
 
 ### Status Updates
 
@@ -51,6 +51,8 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
 ### Action Items
 
 - (Bokdeuk) Open up a discussion item asking for more info on necessity of using keys provided by local device.
+
+- (Bokdeuk) Follow-up on #247 to get responses from @jlmucb
 
 - Ashish: Put-up a Discussion note explaining arch description of s/w components and their plan on how-to integrate with CFCC.
 
