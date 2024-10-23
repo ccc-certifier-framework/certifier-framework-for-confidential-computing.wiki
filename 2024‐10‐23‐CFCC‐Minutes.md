@@ -3,9 +3,9 @@
 **Date**: Wed, Oct, 23, 2024,                **Time**: 6-7 am PST
 
 ## Attendees
-- Community: Aditya Gurajada, John Manferdelli, Chris Ramming
+- Community: Aditya Gurajada, ~John Manferdelli~, Chris Ramming
 - Broadcom: Ye Li, Rado Gerganov
-- Samsung: ~Bokdeuk Jeong~
+- Samsung: Bokdeuk Jeong
 - Others: ~Ashish Pandey,~ Pari Patel (Univ of Missouri)
 - Data Village: Arne Goeteyn, 
 - Jacob Lagerros (London, Open-Source Silicon computing, startup founder)
