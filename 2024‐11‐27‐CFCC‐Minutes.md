@@ -42,7 +42,7 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
         - ACLs may work on code and / or identity for who's using the APIs.
      - Need to investigate which "standard" ACL library / plumbing to use. Something 'standard' will be needed.
 
-  - TBD: CI support for these planned upcomign ports to Android / iOS
+  - TBD: CI support for these planned upcoming ports to Android / iOS
   - Ask Samsung: Is there any updates on their CC on ARM - John Needs real ARM h/w for client-device to test stuff.
    - For factory floor automation, some will be Arm machines.
 
