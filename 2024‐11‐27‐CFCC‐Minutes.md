@@ -1,6 +1,10 @@
 ## Certifier Framework Monthly Meeting
 
-**Date**: Wed, Nov 27, 2024,                **Time**: 6-7 am PST
+**Date**: Wed, Nov 27, 2024, (4th Wed of each month) **Time**: 6-7 am PST
+
+Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?password=3b15fe50-d16c-40af-8e2f-b6b1b5e7124d
+
+(You should be able to join as 'guest' using your mail-ID.)
 
 ### NOTE: Last meeting for 2024. 
   - Dec meeting cancelled as it falls on Christmas Day
