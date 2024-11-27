@@ -47,9 +47,11 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
    - For factory floor automation, some will be Arm machines.
 
 - (Ye): Merged #257 into `/main`
-  - Submitted #259 for review: Add cppcheck static analysis:
-     - Does this address [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251)
-     - Do we still need input from UCB Keystone team. (Aditya had pinged them earlier; no response, yet.)
+  - Submitted [#259](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/pull/259) for review: Add cppcheck static analysis:
+     - This also address [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Fixed as part of this PR.
+     - For now, we don't need need input from UCB Keystone team. 
+        - Ye "fixed" in a hard-way to get stuff compiling, and removed double-definitions. Fixes problem for cppcheck. (Keystone code had multiple definitions in src and test code.)
+        - (Aditya had pinged them earlier; no response, yet.)
 
 
 ## Pending items from past backlog list
