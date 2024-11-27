@@ -20,8 +20,8 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
 
 - Aditya: [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250): Follow-up with John to push the intern project proposal further. Started email thread with John
   - Brought this up today. John's re-thinking this application-idea as we need a client h/w.
-     - Applicaxtions John was thinking of requires on one-side a client-device enabled w/CC of some kind.
-     - With upcoming ideas, John is thinking about the Android port angle (see below).,
+     - For applications: John was thinking of requires on one-side a client-device enabled w/CC of some kind
+     - With upcoming ideas, John is thinking about the Android port angle (see below).
 
 - Team: Noted couple of new issues and did a bit of updates / scrubbing.
 
