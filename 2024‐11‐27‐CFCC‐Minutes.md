@@ -3,7 +3,7 @@
 **Date**: Wed, Nov 27, 2024,                **Time**: 6-7 am PST
 
 ## Attendees
-- Community: Aditya Gurajada, ~John Manferdelli~, Chris Ramming
+- Community: Aditya Gurajada, John Manferdelli, ~Chris Ramming~
 - Broadcom: ~Ye Li~, ~Rado Gerganov~
 - Samsung: Bokdeuk Jeong
 - Others: ~Ashish Pandey~, ~Pari Patel~ (Univ of Missouri)
