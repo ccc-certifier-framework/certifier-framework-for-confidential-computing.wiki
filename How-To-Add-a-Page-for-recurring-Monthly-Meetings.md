@@ -10,7 +10,7 @@
   - You will fill-in the empty `()` later when the page for the next month's minutes is added.
 
 4. In another browser window, open the minutes for the most recent month, say `2024‐10‐23‐CFCC‐Minutes`. Find the **New Page** (green) button on the top-right. 
-  - Right-click that to open a new empty page in a new browser.
+  - Right-click the **New Page** button to open a new empty page in a new browser.
   - Add the title for the next month's minutes. Say, `2024‐11‐27‐CFCC‐Minutes`
 
 5. Back to the minutes page for `2024‐10‐23‐CFCC‐Minutes`. Press the "Edit" button to enter the editor
