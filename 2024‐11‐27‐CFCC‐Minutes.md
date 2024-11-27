@@ -2,6 +2,9 @@
 
 **Date**: Wed, Nov 27, 2024,                **Time**: 6-7 am PST
 
+### NOTE: Last meeting for 2024. Dec meeting cancelled as it's on Christmas Day
+  - Next meeting will be on Wed 22nd Jan 2025
+
 ## Attendees
 - Community: Aditya Gurajada, John Manferdelli, ~Chris Ramming~
 - Broadcom: ~Ye Li~, ~Rado Gerganov~
