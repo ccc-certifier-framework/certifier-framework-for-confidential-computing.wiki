@@ -30,7 +30,13 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
      - Investigating moving CFCC to embedded systems: Needs to add code to existing library to work w/embedded systems
       - Timeline tbd; MOre details in Feb 2025
 
-  - Writing applicatiosns: No client h/w. Looking for porting to Android & MacOSX
+  - Writing applications: No client h/w. Looking for porting to Android & macOS (iPhone).
+    - "Port" to Android may start in 12/2024. Will need adding some primitives
+  - Exploring NSF grants to fund some newer initiatives around CFCC
+
+  - SecureChannel between 2 CC containers w/CFCC: Currently it's integrated protected channel
+     - Looking into ACL'ed APIs on secure Channel: So we can open up a Secure Channel and use APIs w/ACLs
+        - ACLs may work on code and / or identity for who's using the APIs. 
 
 - (Ye): Merged #257 into `/main`
   - Submitted #259 for review: Add cppcheck static analysis:
