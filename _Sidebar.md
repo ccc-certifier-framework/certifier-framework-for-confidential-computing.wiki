@@ -2,7 +2,7 @@
 
 [CFCC-Monthly Meetings](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/Certifier-Framework-Monthly-Meeting-Minutes)
 
-[How-To-Add-Meeting-Minutes-Page](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/How-To-Add-Page-for-recurring-Monthly-Meetings)
+[How-To-Add-Meeting-Minutes-Page](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/How-To-Add-a-Page-for-recurring-Monthly-Meetings)
 
 [CFCC-2024-Meeting-Minutes](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/2024%E2%80%90CFCC%E2%80%90Meeting%E2%80%90Minutes)
 
