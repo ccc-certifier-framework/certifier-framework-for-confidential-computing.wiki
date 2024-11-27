@@ -8,13 +8,13 @@
 
 ## Attendees
 - Community: Aditya Gurajada, John Manferdelli, ~Chris Ramming~
-- Broadcom: ~Ye Li~, ~Rado Gerganov~
-- Samsung: Bokdeuk Jeong
+- Broadcom: Ye Li, ~Rado Gerganov~
+- Samsung: ~Bokdeuk Jeong~
 - Others: ~Ashish Pandey~, ~Pari Patel~ (Univ of Missouri)
 - Data Village: ~Arne Goeteyn~, 
 - ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
 
-Short meeting; low attendance. Went thru quick updates of pending backlog and closed early.
+Short meeting; low attendance. Several updates from John.
 
 ## Agenda
 
