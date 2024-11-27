@@ -68,7 +68,7 @@ Short meeting; low attendance. Several updates from John.
 
 - Aditya will take John's recent writeup on Quantum safe crypto algorithms and update Wiki. Work w/ John to finalize.
 
-- Ye investigated static analysis tooling. Need resolution for issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
+- ~Ye investigated static analysis tooling~. Resolved issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
   - (9/25/2024): Ye said he will try to charge-ahead w/local builds to overcome Keystone build issues. 
     Change is not big; but would be better if it's verified by UCB Keystone folks.
 
