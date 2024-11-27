@@ -53,6 +53,9 @@ Short meeting; low attendance. Several updates from John.
         - Ye "fixed" in a hard-way to get stuff compiling, and removed double-definitions. Fixes problem for cppcheck. (Keystone code had multiple definitions in src and test code.)
         - (Aditya had pinged them earlier; no response, yet.)
 
+  - CCC 2025 Call for Papers is open: Summit is on June 17-18, 2025, SFO: 
+     - Submit talks by ** Jan 17th **
+
 
 ## Pending items from past backlog list
 
