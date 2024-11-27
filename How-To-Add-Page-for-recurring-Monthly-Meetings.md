@@ -29,4 +29,6 @@
   - Paste the URL you saved at the end of step (6) to the new entry you created within the `()`
   - Save this list of meeting minutes page
 
+You should now see the link for the upcoming meeting's minutes; i.e. `2024‐11‐27‐CFCC‐Minutes`. If you click that link, it should take you to the newly created Meeting Minutes page for your next meeting.
+
 You should be done.
