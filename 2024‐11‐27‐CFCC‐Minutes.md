@@ -24,6 +24,14 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
 
 ### Status Updates
 
+- (John):
+  - Gave talk to Germany Acad of Science. May work together to use CC to secure Factory Floors. 
+     - Looking for languages to grant permissions
+     - Investigating moving CFCC to embedded systems: Needs to add code to existing library to work w/embedded systems
+      - Timeline tbd; MOre details in Feb 2025
+
+  - Writing applicatiosns: No client h/w. Looking for porting to Android & MacOSX
+
 - (Ye): Merged #257 into `/main`
   - Submitted #259 for review: Add cppcheck static analysis:
      - Does this address [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251)
