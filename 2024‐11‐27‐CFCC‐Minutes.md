@@ -4,7 +4,7 @@
 
 ### NOTE: Last meeting for 2024. 
   - Dec meeting cancelled as it falls on Christmas Day
-  - Next meeting will be on Wed 22nd Jan 2025
+  - Next meeting will be on **Wed 22nd Jan 2025**
 
 ## Attendees
 - Community: Aditya Gurajada, John Manferdelli, ~Chris Ramming~
@@ -32,21 +32,23 @@ Short meeting; low attendance. Several updates from John.
 ### Status Updates
 
 - (John):
-  - Gave talk to Germany Acad of Science. May work together to use CC to secure Factory Floors. 
+  - Gave talk to Germany Academy of Science. May work together to use CC to secure Factory Floors. 
      - Looking for languages to grant permissions
-     - Investigating moving CFCC to embedded systems: Needs to add code to existing library to work w/embedded systems
-      - Timeline tbd; MOre details in Feb 2025
+     - Investigating moving CFCC to embedded systems: Need to add code to existing library to work w/embedded systems
+      - Timeline tbd; More details in Feb 2025
 
   - Writing applications: No client h/w. Looking for porting to Android & iOS (iPhone).
     - "Port" to Android may start in 12/2024. Will need adding some primitives
+
   - Exploring NSF grants to fund some newer initiatives around CFCC
 
   - SecureChannel between 2 CC containers w/CFCC: Currently it's integrated protected channel
      - Looking into ACL'ed APIs on secure Channel: So we can open up a Secure Channel and use APIs w/ACLs
-        - ACLs may work on code and / or identity for who's using the APIs.
+        - ACLs may work on executable-code and / or identity for who's using the APIs.
      - Need to investigate which "standard" ACL library / plumbing to use. Something 'standard' will be needed.
+       - John was thinking about using Berkeley protocols, but this area needs further investigation
 
-  - TBD: CI support for these planned upcoming ports to Android / iOS
+  - **TBD: CI support** for these planned upcoming ports to Android / iOS
   - Ask Samsung: Is there any updates on their CC on ARM - John Needs real ARM h/w for client-device to test stuff.
    - For factory floor automation, some will be Arm machines.
 
