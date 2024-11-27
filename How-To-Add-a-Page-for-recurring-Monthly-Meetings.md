@@ -7,7 +7,7 @@
 
 3. Copy the entry for the most recent month and insert it ahead of that month. Rename the entry as per the naming convention for the previous entry. 
   - Say, you copy the entry for `2024‐10‐23-CFCC-Minutes` and add an entry for the next month, i.e., `2024‐11‐27-CFCC-Minutes`. Leave the `(https:...)` empty for now.
-  - You will fill it in later when the page for the next month's minutes is added.
+  - You will fill-in the empty `()` later when the page for the next month's minutes is added.
 
 4. In another browser window, open the minutes for the most recent month, say `2024‐10‐23‐CFCC‐Minutes`. Find the **New Page** (green) button on the top-right. 
   - Right-click that to open a new empty page in a new browser.
