@@ -20,12 +20,11 @@ Short meeting; low attendance. Went thru quick updates of pending backlog and cl
 
 ### Status Updates
 
-- (Bok-deuk): Samsung team is busy working on their own Islet project
-   - Finished implementing APIs for providing sealing key. Currently no h/w support.
-   - Implemented in s/w using firmware-provided keys running in TEE.
-   - Qs. [?] Keys retrieved from external sources; should have any requirements to retrieve keys from local device.
+- (Ye): Merged #257 into `/main`
+  - Submitted #259 for review: Add cppcheck static analysis:
+     - Does this address [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251)
+     - Do we still need input from UCB Keystone team. (Aditya had pinged them earlier; no response, yet.)
 
-- (John) Gave a talk on CC in Germany. Flew-in late, so could not attend today.
 
 ## Pending items from past backlog list
 
