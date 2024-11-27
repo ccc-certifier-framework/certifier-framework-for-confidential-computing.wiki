@@ -25,6 +25,10 @@ Short meeting; low attendance. Several updates from John.
 
 - Team: Noted couple of new issues and did a bit of updates / scrubbing.
 
+- John will write-up intern project proposal for application on simulated enclave.
+   - Ye to help wordsmith proposal to a concrete project idea.
+   - Aditya to facilitate organizing this into a formal project proposal w/CCC.
+
 ### Status Updates
 
 - (John):
