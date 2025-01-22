@@ -23,3 +23,6 @@ As there is increasing support on ARM, RISC-V and even AMD based clients for “
 
 --
 P.S. (From John)  Here's a picture of the pi-5 I just bough ($150) to do the work mentioned in the proposal.  It's pretty fast and very quiet.
+
+
+![CFCC-Intern-PI-photo](https://github.com/user-attachments/assets/bd64e70d-69f7-4b16-b71b-d2aa9cd7cf26)
