@@ -21,7 +21,19 @@ Each of these projects would take about three to four weeks and greatly help dri
 
 As there is increasing support on ARM, RISC-V and even AMD based clients for “native” Confidential Computing these applications will become widely useful and, in fact, we also plan to support “embedded controllers” using DICE[1](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/_new#sdfootnote1sym) to enable secure edge systems.
 
---
+----
+
+## Appendix
+
+### Updates from John, on potential work in this area:
+
+My cohorts at Datica and I have identified a way to use "play integrity" on Android to implement CC on Android.  So we'll do a port to that.   
+
+If we get an intern, we'll have them write a secure messaging application which can use the Play integrity mechanism so we can get people using the CF on Android. 
+
+I'm still *VERY* interested in supporting other client platforms but I haven't heard from the RISC-V or Samsung people.   I've bought a couple of Raspberry Pi-5's, which are great ($150 for Mac-like performance, 16GB main memory and 500GB NVRAM disks available) so I might look at a Trust Zone host.  However, I really want the native ARM-VM support if possible, so let me know if you hear anything.  WE could also consider nitro and network cards.
+
+----
 P.S. (From John)  Here's a picture of the pi-5 I just bough ($150) to do the work mentioned in the proposal.  It's pretty fast and very quiet.
 
 
