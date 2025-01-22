@@ -4,3 +4,49 @@ Date: Wed, Jan 29, 2025, (4th Wed of each month) Time: 6-7 am PST
 Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?password=3b15fe50-d16c-40af-8e2f-b6b1b5e7124d
 
 (You should be able to join as 'guest' using your mail-ID.)
+
+## Attendees
+- Community: Aditya Gurajada, John Manferdelli, Chris Ramming
+- Broadcom: Ye Li, Rado Gerganov
+- Samsung: Bokdeuk Jeong
+- Others: ~Ashish Pandey~, ~Pari Patel~ (Univ of Missouri)
+- Data Village: ~Arne Goeteyn~, 
+- ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
+
+## Agenda
+
+- [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250) John has submitted this [CFCC-2025: intern project proposal](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/2025%E2%80%90Intern-Project-Proposal)
+
+- Hear about John's updates: We're also implementing an ACL'ed API interface you can use on the secure channel to provide granular protection of resources via the secure channel (So, for example,  differentiated private data access.)
+
+- John asks (BC folks): We're trying to extend CC to client and embedded devices.  You also saw, in that proposal, a [Raspberry pi based hardware configuration](https://github.com/raspberrypi/rp2350_hacking_challenge) that seems to support it.  I thought Broadcom made the RP and I was wondering if you know any of the engineers who could help tell us about the  interface.
+
+
+
+### Status Updates
+
+- [#260](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/260) protobuf issues on Linux - talk to John.
+
+## Pending items from past backlog list
+
+- Ye - investigate and come-up with a recommendation for a static analysis tool to be implemented in our repo
+
+- Rado -- investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
+- Aditya -- once the tools / processes are identified, will coordinate with Ye & Rado to implement the dev/Ci-processes required.
+
+- Aditya -- follow-up on code-level cleanup items for Ubuntu-Linux, sev-simulator changes
+
+- Aditya will take John's recent writeup on Quantum safe crypto algorithms and update Wiki. Work w/ John to finalize.
+
+- ~Ye investigated static analysis tooling~. Resolved issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
+  - (9/25/2024): Ye said he will try to charge-ahead w/local builds to overcome Keystone build issues. 
+    Change is not big; but would be better if it's verified by UCB Keystone folks.
+
+  - (Aditya) Pushed off email to UCB Keystone owners asking for engineer to work with Ye on issue #251
+  - 9/25/2024: Alex from UCB is trying to reach Dayeol Lee.
+
+- Rado will try to push on integrating sanitizers into CFCC builds... back-burner work.
+
+
+### Action Items
+
