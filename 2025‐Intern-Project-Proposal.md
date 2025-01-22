@@ -20,3 +20,6 @@ The two initial applications we would have an intern implement are:
 Each of these projects would take about three to four weeks and greatly help drive client side support and would benefit by having expert mentoring by investigators with deep knowledge of all these technologies.  The intern could also help with Certifier support for these platforms.
 
 As there is increasing support on ARM, RISC-V and even AMD based clients for “native” Confidential Computing these applications will become widely useful and, in fact, we also plan to support “embedded controllers” using DICE[1](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/_new#sdfootnote1sym) to enable secure edge systems.
+
+--
+P.S. (From John)  Here's a picture of the pi-5 I just bough ($150) to do the work mentioned in the proposal.  It's pretty fast and very quiet.
