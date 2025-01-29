@@ -1,10 +1,12 @@
-**Date**: Wed, Jan 29, 2025, (4th Wed of each month) [Delayed by a week for this month.]
+**Date**: Wed, Jan 29, 2025, (4th Wed of each month) [Delayed by a week for this month.] Next: Wed, Feb 26, 2025
 
 **Time**: 6-7 am PST
 
 Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?password=3b15fe50-d16c-40af-8e2f-b6b1b5e7124d
 
 (You should be able to join as 'guest' using your mail-ID.)
+
+
 
 ## Attendees
 - Community: Aditya Gurajada, ~John Manferdelli~, ~Chris Ramming~
@@ -35,27 +37,34 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 ## Pending items from past backlog list
 
-- Ye - investigate and come-up with a recommendation for a static analysis tool to be implemented in our repo
-17-18th June, and deadline for submissions is 17th Feb.
-- Rado -- investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
+- [#259] Ye - investigate and come-up with a recommendation for a static analysis tool to be implemented in our repo: Merged and closed in 12/2024.
+
+- ~Rado~ Reassigned to Ye - To investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
+  - 1/29/2025: Revisited. (CFCC wanted us to do this kind of pre-check working.) Pending for now ...
+
 - Aditya -- once the tools / processes are identified, will coordinate with Ye & Rado to implement the dev/Ci-processes required.
 
 - Aditya -- follow-up on code-level cleanup items for Ubuntu-Linux, sev-simulator changes
 
 - Aditya will take John's recent writeup on Quantum safe crypto algorithms and update Wiki. Work w/ John to finalize.
 
-- ~Ye investigated static analysis tooling~. Resolved issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
+- ~Ye investigated static analysis tooling~. Resolved issue [#251](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/251). 
+
+  - (1/29/2025): Re-discussed. The PR has been merged, and above issue can be closed.
+   Need input from Keystone folks. Aditya to connect Keystone folks & Ye to drive this further.
+
   - (9/25/2024): Ye said he will try to charge-ahead w/local builds to overcome Keystone build issues. 
     Change is not big; but would be better if it's verified by UCB Keystone folks.
 
   - (Aditya) Pushed off email to UCB Keystone owners asking for engineer to work with Ye on issue #251
   - 9/25/2024: Alex from UCB is trying to reach Dayeol Lee.
 
-- Rado will try to push on integrating sanitizers into CFCC builds... back-burner work.
+- Rado will try to push on integrating sanitizers into CFCC builds... back-burner work. (Rado's busy; won't be done any time soon.)
 
 
 ### Action Items
 
 - (John asks) Would love to hear the status of ARM CC from Samsung.
+- Aditya to follow-up w/Sal asking how the https://www.bestpractices.dev/en/projects/8912#analysis will be updated to reflect Ye's cleanup for static analysis tooling.
 
 
