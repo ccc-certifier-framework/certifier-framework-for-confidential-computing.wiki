@@ -12,7 +12,7 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 - Community: Aditya Gurajada, ~John Manferdelli~, ~Chris Ramming~
 - Broadcom: Ye Li, Rado Gerganov
 - Samsung: ~Bokdeuk Jeong~
-- Others: ~Ashish Pandey~, ~Pari Patel~ (Univ of Missouri)
+- Others: ~Ashish Pandey~, Pari Patel (Univ of Missouri)
 - Data Village: ~Arne Goeteyn~, 
 - ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
 
@@ -60,6 +60,14 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
   - 9/25/2024: Alex from UCB is trying to reach Dayeol Lee.
 
 - Rado will try to push on integrating sanitizers into CFCC builds... back-burner work. (Rado's busy; won't be done any time soon.)
+
+- Pari (Univ of Missouri): Trying to create multi-server communication with few diff Linux VMs.
+  - Want to establish the connection between a cluster.
+  - Want to customize few different workflows within the framework.
+  - Was able to build very simple workflows as a POC
+  - Using CFCC package to simulate the enclave, to securely process the workflows.
+      - Have overcome bootstrap issues with using and integrating apps on top of CFCC library
+  - Plan for a short demo on 2/27/2025: Message communication and execution of the workflow
 
 
 ### Action Items
