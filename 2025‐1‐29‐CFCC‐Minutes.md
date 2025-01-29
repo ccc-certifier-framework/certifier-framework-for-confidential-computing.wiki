@@ -7,9 +7,9 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 (You should be able to join as 'guest' using your mail-ID.)
 
 ## Attendees
-- Community: Aditya Gurajada, John Manferdelli, Chris Ramming
+- Community: Aditya Gurajada, ~John Manferdelli~, ~Chris Ramming~
 - Broadcom: Ye Li, Rado Gerganov
-- Samsung: Bokdeuk Jeong
+- Samsung: ~Bokdeuk Jeong~
 - Others: ~Ashish Pandey~, ~Pari Patel~ (Univ of Missouri)
 - Data Village: ~Arne Goeteyn~, 
 - ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
@@ -19,6 +19,8 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 - [#250](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/250) John has submitted this [CFCC-2025: intern project proposal](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/2025%E2%80%90Intern-Project-Proposal)
 
 - Hear about John's updates: We're also implementing an ACL'ed API interface you can use on the secure channel to provide granular protection of resources via the secure channel (So, for example,  differentiated private data access.)
+
+  - As we discussed last time, Paul England and I are working on a certifier supported Android implementation and I did a granular access control system for API and highly differentiated sharing over a certifier channel.  This facilitates data sharing as well as secure conferencing.
 
 - John asks (BC folks): We're trying to extend CC to client and embedded devices.  You also saw, in that proposal, a [Raspberry pi based hardware configuration](https://github.com/raspberrypi/rp2350_hacking_challenge) that seems to support it.  I thought Broadcom made the RP and I was wondering if you know any of the engineers who could help tell us about the  interface.
 
@@ -50,4 +52,7 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 
 ### Action Items
+
+- (John asks) Would love to hear the status of ARM CC from Samsung.
+
 
