@@ -30,10 +30,13 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 - [#260](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/260) protobuf issues on Linux - talk to John.
 
+- Notifications:
+  - CCC Summit 2025 in SFO 17-18th June, and deadline for submitting presentation proposal is 17th Feb.
+
 ## Pending items from past backlog list
 
 - Ye - investigate and come-up with a recommendation for a static analysis tool to be implemented in our repo
-
+17-18th June, and deadline for submissions is 17th Feb.
 - Rado -- investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
 - Aditya -- once the tools / processes are identified, will coordinate with Ye & Rado to implement the dev/Ci-processes required.
 
