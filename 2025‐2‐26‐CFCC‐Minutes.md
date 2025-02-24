@@ -26,6 +26,8 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 - John asks (BC folks): We're trying to extend CC to client and embedded devices.  You also saw, in that proposal, a [Raspberry pi based hardware configuration](https://github.com/raspberrypi/rp2350_hacking_challenge) that seems to support it.  I thought Broadcom made the RP and I was wondering if you know any of the engineers who could help tell us about the  interface.
 
+- Reminder from CCC-TAC: CFCC Annual review: Proposed dates - 20 Feb, 06 Mar, 20 Mar: John / Chris - Someone needs to respond to Renu Chauhan [rchauhan@linuxfoundation.org](mailto:rchauhan@linuxfoundation.org)
+
 
 
 ### Status Updates
@@ -33,11 +35,10 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 - [#260](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/260) protobuf issues on Linux - talk to John.
 
 - Notifications:
-  - CCC Summit 2025 in SFO 17-18th June, and deadline for submitting presentation proposal is 17th Feb.
+  - CCC Summit 2025 in SFO 17-18th June, and ~deadline for submitting presentation proposal is 17th Feb.~
 
 ## Pending items from past backlog list
 
-- [#259] Ye - investigate and come-up with a recommendation for a static analysis tool to be implemented in our repo: Merged and closed in 12/2024.
 
 - ~Rado~ Reassigned to Ye - To investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
   - 1/29/2025: Revisited. (CFCC wanted us to do this kind of pre-check working.) Pending for now ...
