@@ -9,14 +9,14 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 
 ## Attendees
-- Community: Aditya Gurajada, John Manferdelli, ~Chris Ramming~
-- Broadcom: Ye Li, Rado Gerganov
+- Community: Aditya Gurajada, John Manferdelli, Chris Ramming
+- Broadcom: Ye Li, ~Rado Gerganov~
 - Samsung: Bokdeuk Jeong
 - Univ of Missouri: Ashish Pandey, Pari Patel, Bishwas Wagle, Mauro Lemus, Prof. Calyam
 - Data Village: ~Arne Goeteyn~, 
 - ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
 - Sakul Gupta, Micron
-- 
+
 
 ## Agenda
 
@@ -108,8 +108,8 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 - U.Missouri AIs:
    - Log an Issue for Python example scenario.
-   - Open up discussions questions that are open
+   - Open up discussions items for questions they have
 
-- Aditya / Ye - chase the CCC-summit multi-party demo and share with U.Miss team.
+- Aditya / Ye - chase the CCC-summit multi-party demo & collateral and share with U.Miss team.
 
 
