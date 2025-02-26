@@ -26,7 +26,7 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 - John asks (BC folks): We're trying to extend CC to client and embedded devices.  You also saw, in that proposal, a [Raspberry pi based hardware configuration](https://github.com/raspberrypi/rp2350_hacking_challenge) that seems to support it.  I thought Broadcom made the RP and I was wondering if you know any of the engineers who could help tell us about the  interface.
 
-- Reminder from CCC-TAC: CFCC Annual review: Proposed dates - 20 Feb, 06 Mar, 20 Mar: John / Chris - Someone needs to respond to Renu Chauhan [rchauhan@linuxfoundation.org](mailto:rchauhan@linuxfoundation.org)
+- Reminder from CCC-TAC: CFCC Annual review: Proposed date - *Thu, 06 Mar*: John / Chris - Someone needs to respond to Renu Chauhan [rchauhan@linuxfoundation.org](mailto:rchauhan@linuxfoundation.org)
 
 
 
