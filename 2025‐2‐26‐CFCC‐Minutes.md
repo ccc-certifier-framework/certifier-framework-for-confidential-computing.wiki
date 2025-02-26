@@ -9,12 +9,14 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 
 ## Attendees
-- Community: Aditya Gurajada, ~John Manferdelli~, ~Chris Ramming~
+- Community: Aditya Gurajada, John Manferdelli, ~Chris Ramming~
 - Broadcom: Ye Li, Rado Gerganov
-- Samsung: ~Bokdeuk Jeong~
-- Others: ~Ashish Pandey~, Pari Patel (Univ of Missouri)
+- Samsung: Bokdeuk Jeong
+- Univ of Missouri: Ashish Pandey, Pari Patel, Bishwas Wagle, Mauro Lemus, Prof. Calyam
 - Data Village: ~Arne Goeteyn~, 
 - ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
+- Sakul Gupta, Micron
+- 
 
 ## Agenda
 
@@ -26,16 +28,41 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 - John asks (BC folks): We're trying to extend CC to client and embedded devices.  You also saw, in that proposal, a [Raspberry pi based hardware configuration](https://github.com/raspberrypi/rp2350_hacking_challenge) that seems to support it.  I thought Broadcom made the RP and I was wondering if you know any of the engineers who could help tell us about the  interface.
 
-- Reminder from CCC-TAC: CFCC Annual review: Proposed date - *Thu, 06 Mar*: John / Chris - Someone needs to respond to Renu Chauhan [rchauhan@linuxfoundation.org](mailto:rchauhan@linuxfoundation.org)
+- Reminder from CCC-TAC: CFCC Annual review: Proposed date - **Thu, 06 Mar**: John / Chris - Someone needs to respond to Renu Chauhan [rchauhan@linuxfoundation.org](mailto:rchauhan@linuxfoundation.org)
 
 
 
 ### Status Updates
 
+- 1 day session (sometime in 2/2025) in DC of CC at National Academy of Sciences. John will share Vimeo link. Talk from Qualcomm about diff cc Platforms.
+
+- Paul England (ex-MS) and John working on a co doing research in CC area. 
+  - John developed secure-integrated protected scure channel. Added stuff to the CFCC library to do granular resource protection.
+  - Gives granular access to resources like "files"
+  - John has done it in a diff GitHub. Will port to CFCC repo and will generate a PR for this work.
+  - John will share info. Aditya to open an Issue for the port.
+
+- Paul & John working on getting CFCC on more clients. Talking to Qualcomm guys about this. To get wider deployment.
+  - Working on Android implementation, which is all h/w for now.
+  - Qualcomm's CCA is based on ARM architecture; Some discussion happened on this topic (Ye, Bokdeuk ...)
+  - John to plan-ahead if any s/w components have to be peeled-off of their work and re-integrate back to CFCC repo
+
 - [#260](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/260) protobuf issues on Linux - talk to John.
 
 - Notifications:
   - CCC Summit 2025 in SFO 17-18th June, and ~deadline for submitting presentation proposal is 17th Feb.~
+
+- Presentation from U.Missouri Ashish Pandey on their progress with CFCC:
+  - Volunteer Edge Computing.
+  - Use machines that are not cloud-based and to create group of machines for shared computing resources
+  - Workflow from BioInformatics, demo'ing how data passes thru diff tools (in-built processes)
+  - Looking at ways to inject CC to improve security of these nodes "volunteered" by 3rd-party providers
+   - Want to execute tasks on machines that are CC and secure
+   - Would like ACL mechanism built on top of CFCC, so cooperating users can share data between pieces of the workflow
+
+  - Discussion:
+    - Sample Py programs are failing due to missing CFCC library
+    - 
 
 ## Pending items from past backlog list
 
@@ -75,5 +102,14 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 - (John asks) Would love to hear the status of ARM CC from Samsung.
 - Aditya to follow-up w/Sal asking how the https://www.bestpractices.dev/en/projects/8912#analysis will be updated to reflect Ye's cleanup for static analysis tooling.
+
+- Ye to follow-up w/John on CCC Intern project proposal. Aditya will help coordinate pushing this forward to CCC
+- John to coordinate w/ Chris & Ye about CCC annual review
+
+- U.Missouri AIs:
+   - Log an Issue for Python example scenario.
+   - Open up discussions questions that are open
+
+- Aditya / Ye - chase the CCC-summit multi-party demo and share with U.Miss team.
 
 
