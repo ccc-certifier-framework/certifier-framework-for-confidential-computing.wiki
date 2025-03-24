@@ -4,6 +4,8 @@
 
 [How-To-Add-Meeting-Minutes-Page](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/How-To-Add-a-Page-for-recurring-Monthly-Meetings)
 
+  - [How To Manage CFCC Meeting from Linux Foundation Site](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/How-To-Manage-CFCC-Meeting-from-Linux-Foundation-Site)
+
 CFCC-2025-Meeting-Minutes:
 
 - [2025‐3‐26-CFCC-Minutes](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/wiki/2025%E2%80%903%E2%80%9026%E2%80%90CFCC%E2%80%90Minutes)
