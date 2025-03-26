@@ -24,7 +24,8 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 ## Updates
 
 - John presented at TAC annual review of CFCC project - updates?
-- Issue [#261](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/261)
+- Issue [#261](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/261) Update OpenSSF Best Practices badge
+- Issue [#262](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/262) Issue while executing simple_app_python from sample_apps
 - John's starting to include the new acl library in the branch acl_lib.  In the course of doing this, he noticed almost none of the certifier make files work without significant changes related to protobuf. 
 
 - Making things work with recent protobuf versions: There are almost no changes just to introduce C++17 (Change C++14 to C++17 in the CFLAGS definition and fix a byte conflict introduced by a new byte definition in std).
