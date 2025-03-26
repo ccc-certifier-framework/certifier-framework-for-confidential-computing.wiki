@@ -80,4 +80,4 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
   - How to create clients in diff machines. Guide docs are not proper.
     - Ye pointed Ashish to [this doc in our repo, simple-App-Under-Gramine-SEV](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/tree/main/sample_apps/simple_app_under_gramine_sev)
     - Need better example / docs for nested attestation usages
-  - 
+  - Create required issues for things that need improvement; code-, feature-, usability or docs.
