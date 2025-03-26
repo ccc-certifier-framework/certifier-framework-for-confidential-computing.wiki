@@ -1,4 +1,4 @@
-**Date**: Wed, Mar 26, 2025, (4th Wed of each month) Next: Wed, Apr 23, 2025
+**Date**: Wed, Mar 26, 2025, (4th Wed of each month)                            **Next**: Wed, Apr 23, 2025
 
 **Time**: 6-7 am PST
 
@@ -9,13 +9,14 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 
 ## Attendees
-- Community: Aditya Gurajada, John Manferdelli, Chris Ramming
+- Community: Aditya Gurajada, ~John Manferdelli~, ~Chris Ramming~
 - Broadcom: Ye Li, ~Rado Gerganov~
-- Samsung: Bokdeuk Jeong
-- Univ of Missouri: Ashish Pandey, Pari Patel, Bishwas Wagle, Mauro Lemus, Prof. Calyam
+- Samsung: ~Bokdeuk Jeong~
+- Univ of Missouri: Ashish Pandey, Pari Patel, Bishwas Wagle, ~Mauro Lemus, Prof. Calyam~
+- Paul Howard, ARM, TAC members at CCC, Project liason for CFCC
 - Data Village: ~Arne Goeteyn~, 
 - ~Jacob Lagerros~ (London, Open-Source Silicon computing, startup founder)
-- Sakul Gupta, Micron
+- ~Sakul Gupta~, Micron
 
 ----
 ## Agenda
@@ -40,6 +41,21 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
   - Making it part of the Certifier will be a separate checkin and will involve getting rid of some duplicate definitions. 
   - The independent prototype does not affect the current operation of the CF.  The prototype was finished in another repository and factoring it into smaller checkins does not seem worthwhile.
 
+- Updates from U.Missouri on plans to use CFCC
+  - Volunteer Edge Computing: Use resources that are locally available (Linux or Cloud-VMs)
+  - To run scientific workloads, for now BioInformatics w/l - Lots of data crunching
+     - Goal: Cost-effective + Security built-in.
+  - Ashish walked-thru their arch pptx. Active discussions & feedback provided by Ye.
+
+- Welcome Paul, Solution Arch from ARM. 
+  - Now rep from ARM to TAC, took on CFCC as a liason volunteer for CFCC
+  - Role: Conduit between CFCC community and CCC/TAC.
+  - Charter: Written [charter](https://github.com/confidential-computing/governance/blob/main/project-liaisons.md) exists for liason. Helping with annual review
+  - Interested in overlap between CFCC and other CCC/TAC-projects, which have stuff to do w/attestation. 
+    - E.g., Veraison
+  - Interested in CFCC's standards effort - Ecosystem harmonization - Should work directly w/John
+
+
 ## Pending items from past backlog list
 
 
@@ -59,3 +75,9 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 
 ### Action Items
+
+- UM: Issues:
+  - How to create clients in diff machines. Guide docs are not proper.
+    - Ye pointed Ashish to [this doc in our repo, simple-App-Under-Gramine-SEV](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/tree/main/sample_apps/simple_app_under_gramine_sev)
+    - Need better example / docs for nested attestation usages
+  - 
