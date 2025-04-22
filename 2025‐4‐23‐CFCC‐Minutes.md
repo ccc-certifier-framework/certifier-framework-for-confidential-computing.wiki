@@ -40,6 +40,8 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
   - The independent prototype does not affect the current operation of the CF.  The prototype was finished in another repository and factoring it into smaller checkins does not seem worthwhile.
 
 - Updates from U.Missouri on plans to use CFCC
+
+- Pushing forward CCCC-Mentorship project proposal (Paul's trying to help Pari ...)
   
 
 ## Pending items from past backlog list
