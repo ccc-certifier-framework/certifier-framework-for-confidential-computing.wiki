@@ -23,10 +23,9 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 
 ## Updates
 
-- John presented at TAC annual review of CFCC project - updates?
+- PR [#263](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/pull/263/commits) John pushed some changes into CFCC repo - for new ACL library.
 - Issue [#261](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/261) Update OpenSSF Best Practices badge
-- Issue [#262](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/262) Issue while executing simple_app_python from sample_apps
-- John's starting to include the new acl library in the branch acl_lib.  In the course of doing this, he noticed almost none of the certifier make files work without significant changes related to protobuf. 
+- Issue [#262](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing/issues/262) Issue while executing simple_app_python from sample_apps - No progress from Aditya
 
 - Making things work with recent protobuf versions: There are almost no changes just to introduce C++17 (Change C++14 to C++17 in the CFLAGS definition and fix a byte conflict introduced by a new byte definition in std).
   - All the significant changes happen because of the new protobuf.  There is no half measure.
@@ -41,22 +40,9 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
   - The independent prototype does not affect the current operation of the CF.  The prototype was finished in another repository and factoring it into smaller checkins does not seem worthwhile.
 
 - Updates from U.Missouri on plans to use CFCC
-  - Volunteer Edge Computing: Use resources that are locally available (Linux or Cloud-VMs)
-  - To run scientific workloads, for now BioInformatics w/l - Lots of data crunching
-     - Goal: Cost-effective + Security built-in.
-  - Ashish walked-thru their arch pptx. Active discussions & feedback provided by Ye.
-
-- Welcome Paul, Solution Arch from ARM. 
-  - Now rep from ARM to TAC, took on CFCC as a liason volunteer for CFCC
-  - Role: Conduit between CFCC community and CCC/TAC.
-  - Charter: Written [charter](https://github.com/confidential-computing/governance/blob/main/project-liaisons.md) exists for liason. Helping with annual review
-  - Interested in overlap between CFCC and other CCC/TAC-projects, which have stuff to do w/attestation. 
-    - E.g., Veraison
-  - Interested in CFCC's standards effort - Ecosystem harmonization - Should work directly w/John
-
+  
 
 ## Pending items from past backlog list
-
 
 - ~Rado~ Reassigned to Ye - To investigate and come-up with a recommendation for a dynamic analysis tool to be implemented in our repo
   - 1/29/2025: Revisited. (CFCC wanted us to do this kind of pre-check working.) Pending for now ...
@@ -70,7 +56,6 @@ Meeting Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99864751424?
 - Rado will try to push on integrating sanitizers into CFCC builds... back-burner work. (Rado's busy; won't be done any time soon.)
 
 - Pari (Univ of Missouri): Trying to create multi-server communication with few diff Linux VMs.
-
 
 
 ### Action Items
